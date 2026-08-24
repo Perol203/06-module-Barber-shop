@@ -1,0 +1,7 @@
+{
+  "name": "estilo-livre-barbearia",
+  "private": true,
+  "dependencies": {
+    "bootstrap": "^5.3.8"
+  }
+}

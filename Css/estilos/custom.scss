@@ -1,0 +1,145 @@
+
+@import "../../node_modules/bootstrap/scss/bootstrap";
+
+:root {
+  --bg-dark: #121212;
+  --bg-light: #1c1c1e;
+  --gold: #d4af37;
+  --text: #f4f4f4;
+  --muted: #d0d0d0;
+  --border: rgba(255, 255, 255, 0.12);
+}
+
+body {
+  background: var(--bg-dark);
+  color: var(--text);
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.topo {
+  background: rgba(18, 18, 18, 0.95);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar-brand {
+  color: var(--text) !important;
+  font-weight: 700;
+  letter-spacing: 0.08rem;
+}
+
+.nav-link {
+  color: rgba(255, 255, 255, 0.7) !important;
+  font-weight: 600;
+}
+
+.nav-link:hover {
+  color: var(--gold) !important;
+}
+
+.hero {
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url("https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1500&q=80") center/cover no-repeat;
+  padding: 7rem 0;
+}
+
+.hero h1 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+
+.hero p,
+.sobre p,
+.servicos .card-text,
+.depoimentos p,
+.contato p,
+.contato li {
+  color: var(--muted);
+}
+
+.btn-primary {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: #111;
+  font-weight: 700;
+}
+
+.btn-primary:hover {
+  background: #e7c65a;
+  border-color: #e7c65a;
+  color: #111;
+}
+
+.sobre,
+.contato {
+  background: #101011;
+}
+
+.servicos {
+  background: var(--bg-light);
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  color: var(--text);
+}
+
+.card strong {
+  color: var(--gold);
+}
+
+.depoimentos {
+  background: #0d0d0e;
+}
+
+.carousel-inner {
+  min-height: 220px;
+}
+
+.carousel-item {
+  padding: 1rem;
+}
+
+.carousel p {
+  max-width: 700px;
+  margin: 0 auto 1rem;
+  font-size: 1.1rem;
+}
+
+.contato form {
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+}
+
+.form-control {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.form-control::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.rodape {
+  background: #090909;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+}
+
+@media (max-width: 767.98px) {
+  .hero {
+    padding: 5rem 0;
+    text-align: center;
+  }
+}
